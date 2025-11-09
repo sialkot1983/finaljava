@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "tGxyJwRjc30=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\whah2\\final-java\\udemy-webapp\\udemy-webapp\\udemy-webapp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\whah2\\.nuget\\packages\\microsoft.netcore.app.ref\\6.0.36\\microsoft.netcore.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\whah2\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\6.0.36\\microsoft.windowsdesktop.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\whah2\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\6.0.36\\microsoft.aspnetcore.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\whah2\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\6.0.36\\microsoft.netcore.app.host.win-x64.6.0.36.nupkg.sha512"
+  ],
+  "logs": []
+}
